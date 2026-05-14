@@ -16,7 +16,7 @@ import okhttp3.Response;
 
 public class GeminiApiClient {
 
-    private static final String API_KEY = "AIzaSyClYtD4Y1FkDW8Ze0lOCCJU1kdlD-8c4Ww";
+    private static final String API_KEY = "YOUR_GEMINI_API_KEY_HERE";
     private static final String API_URL =
             "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + API_KEY;
 
